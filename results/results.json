@@ -1,0 +1,1661 @@
+{
+  "e1": [
+    {
+      "provider": "aws",
+      "plan": "onDemand",
+      "monthly": 429957.65,
+      "annual": 5159491.800000001,
+      "lines": [
+        {
+          "category": "compute",
+          "label": "2,400 vCPU on EC2 m6i (4 GiB/vCPU)",
+          "monthly": 84096,
+          "sourceIds": [
+            "awsEc2"
+          ]
+        },
+        {
+          "category": "blockStorage",
+          "label": "90,000 GB EBS gp3",
+          "monthly": 7200,
+          "sourceIds": [
+            "awsEbs"
+          ]
+        },
+        {
+          "category": "kubernetes",
+          "label": "6 EKS clusters",
+          "monthly": 438.00000000000006,
+          "sourceIds": [
+            "awsEks"
+          ]
+        },
+        {
+          "category": "database",
+          "label": "30 x Aurora MySQL db.r6g.4xlarge, 40,000 GB, 52,000M I/O",
+          "monthly": 59864.4,
+          "sourceIds": [
+            "awsAurora",
+            "awsAuroraStorage"
+          ]
+        },
+        {
+          "category": "cache",
+          "label": "25 x ElastiCache cache.r6g.2xlarge",
+          "monthly": 14983.249999999998,
+          "sourceIds": [
+            "awsElasticache"
+          ]
+        },
+        {
+          "category": "search",
+          "label": "100 x OpenSearch r6g.2xlarge.search, 80,000 GB gp3",
+          "monthly": 58670,
+          "sourceIds": [
+            "awsOpenSearch"
+          ]
+        },
+        {
+          "category": "objectStorage",
+          "label": "S3 Standard, 8 PB billed (all copies)",
+          "monthly": 170150,
+          "sourceIds": [
+            "awsS3",
+            "spend2022"
+          ]
+        },
+        {
+          "category": "cdn",
+          "label": "CloudFront, 75 TB/month",
+          "monthly": 5465,
+          "sourceIds": [
+            "awsCloudFront"
+          ]
+        },
+        {
+          "category": "egress",
+          "label": "Data transfer out, 400 TB/month",
+          "monthly": 23791,
+          "sourceIds": [
+            "awsS3"
+          ]
+        },
+        {
+          "category": "misc",
+          "label": "Load balancers, NAT, monitoring, DNS (unitemized remainder of the 2022 bill)",
+          "monthly": 5300,
+          "sourceIds": [
+            "spend2022",
+            "assumption"
+          ]
+        }
+      ]
+    },
+    {
+      "provider": "aws",
+      "plan": "commit1y",
+      "monthly": 360407.05000000005,
+      "annual": 4324884.600000001,
+      "lines": [
+        {
+          "category": "compute",
+          "label": "2,400 vCPU on EC2 m6i (4 GiB/vCPU)",
+          "monthly": 55626,
+          "sourceIds": [
+            "awsEc2"
+          ]
+        },
+        {
+          "category": "blockStorage",
+          "label": "90,000 GB EBS gp3",
+          "monthly": 7200,
+          "sourceIds": [
+            "awsEbs"
+          ]
+        },
+        {
+          "category": "kubernetes",
+          "label": "6 EKS clusters",
+          "monthly": 438.00000000000006,
+          "sourceIds": [
+            "awsEks"
+          ]
+        },
+        {
+          "category": "database",
+          "label": "30 x Aurora MySQL db.r6g.4xlarge, 40,000 GB, 52,000M I/O",
+          "monthly": 39180,
+          "sourceIds": [
+            "awsAurora",
+            "awsAuroraStorage"
+          ]
+        },
+        {
+          "category": "cache",
+          "label": "25 x ElastiCache cache.r6g.2xlarge",
+          "monthly": 10238.250000000002,
+          "sourceIds": [
+            "awsElasticache"
+          ]
+        },
+        {
+          "category": "search",
+          "label": "100 x OpenSearch r6g.2xlarge.search, 80,000 GB gp3",
+          "monthly": 43018.80000000001,
+          "sourceIds": [
+            "awsOpenSearch"
+          ]
+        },
+        {
+          "category": "objectStorage",
+          "label": "S3 Standard, 8 PB billed (all copies)",
+          "monthly": 170150,
+          "sourceIds": [
+            "awsS3",
+            "spend2022"
+          ]
+        },
+        {
+          "category": "cdn",
+          "label": "CloudFront, 75 TB/month",
+          "monthly": 5465,
+          "sourceIds": [
+            "awsCloudFront"
+          ]
+        },
+        {
+          "category": "egress",
+          "label": "Data transfer out, 400 TB/month",
+          "monthly": 23791,
+          "sourceIds": [
+            "awsS3"
+          ]
+        },
+        {
+          "category": "misc",
+          "label": "Load balancers, NAT, monitoring, DNS (unitemized remainder of the 2022 bill)",
+          "monthly": 5300,
+          "sourceIds": [
+            "spend2022",
+            "assumption"
+          ]
+        }
+      ]
+    },
+    {
+      "provider": "aws",
+      "plan": "commit3y",
+      "monthly": 323701.5,
+      "annual": 3884418,
+      "lines": [
+        {
+          "category": "compute",
+          "label": "2,400 vCPU on EC2 m6i (4 GiB/vCPU)",
+          "monthly": 38149.799999999996,
+          "sourceIds": [
+            "awsEc2"
+          ]
+        },
+        {
+          "category": "blockStorage",
+          "label": "90,000 GB EBS gp3",
+          "monthly": 7200,
+          "sourceIds": [
+            "awsEbs"
+          ]
+        },
+        {
+          "category": "kubernetes",
+          "label": "6 EKS clusters",
+          "monthly": 438.00000000000006,
+          "sourceIds": [
+            "awsEks"
+          ]
+        },
+        {
+          "category": "database",
+          "label": "30 x Aurora MySQL db.r6g.4xlarge, 40,000 GB, 52,000M I/O",
+          "monthly": 30240,
+          "sourceIds": [
+            "awsAurora",
+            "awsAuroraStorage"
+          ]
+        },
+        {
+          "category": "cache",
+          "label": "25 x ElastiCache cache.r6g.2xlarge",
+          "monthly": 7774.5,
+          "sourceIds": [
+            "awsElasticache"
+          ]
+        },
+        {
+          "category": "search",
+          "label": "100 x OpenSearch r6g.2xlarge.search, 80,000 GB gp3",
+          "monthly": 35193.2,
+          "sourceIds": [
+            "awsOpenSearch"
+          ]
+        },
+        {
+          "category": "objectStorage",
+          "label": "S3 Standard, 8 PB billed (all copies)",
+          "monthly": 170150,
+          "sourceIds": [
+            "awsS3",
+            "spend2022"
+          ]
+        },
+        {
+          "category": "cdn",
+          "label": "CloudFront, 75 TB/month",
+          "monthly": 5465,
+          "sourceIds": [
+            "awsCloudFront"
+          ]
+        },
+        {
+          "category": "egress",
+          "label": "Data transfer out, 400 TB/month",
+          "monthly": 23791,
+          "sourceIds": [
+            "awsS3"
+          ]
+        },
+        {
+          "category": "misc",
+          "label": "Load balancers, NAT, monitoring, DNS (unitemized remainder of the 2022 bill)",
+          "monthly": 5300,
+          "sourceIds": [
+            "spend2022",
+            "assumption"
+          ]
+        }
+      ]
+    },
+    {
+      "provider": "gcp",
+      "plan": "onDemand",
+      "monthly": 425998.47220108035,
+      "annual": 5111981.666412964,
+      "lines": [
+        {
+          "category": "compute",
+          "label": "2,400 vCPU on Compute Engine n2-standard (20% sustained-use discount)",
+          "monthly": 68047.68000000001,
+          "sourceIds": [
+            "gcpCompute",
+            "gcpCud"
+          ]
+        },
+        {
+          "category": "blockStorage",
+          "label": "90,000 GB balanced persistent disk",
+          "monthly": 9000,
+          "sourceIds": [
+            "assumption"
+          ]
+        },
+        {
+          "category": "kubernetes",
+          "label": "6 GKE Standard clusters",
+          "monthly": 438.00000000000006,
+          "sourceIds": [
+            "assumption"
+          ]
+        },
+        {
+          "category": "database",
+          "label": "Cloud SQL MySQL: 10 HA primaries + 20 read replicas (16 vCPU / 128 GiB), storage on every copy",
+          "monthly": 72658.56,
+          "sourceIds": [
+            "gcpSql"
+          ]
+        },
+        {
+          "category": "cache",
+          "label": "Memorystore for Redis Standard, 660 GiB provisioned (replica included)",
+          "monthly": 14459.475,
+          "sourceIds": [
+            "gcpRedis"
+          ]
+        },
+        {
+          "category": "search",
+          "label": "Self-managed Elasticsearch: 100 x n2-highmem-8 + 80,000 GB SSD PD (no managed OpenSearch on GCP)",
+          "monthly": 44207.44,
+          "sourceIds": [
+            "gcpHighmem",
+            "assumption"
+          ]
+        },
+        {
+          "category": "objectStorage",
+          "label": "Cloud Storage Standard dual-region, 8 PB billed (all copies)",
+          "monthly": 177600,
+          "sourceIds": [
+            "gcpStorage"
+          ]
+        },
+        {
+          "category": "cdn",
+          "label": "Cloud CDN, 75 TB/month (+10% cache fill)",
+          "monthly": 4167.554813385009,
+          "sourceIds": [
+            "gcpCdn"
+          ]
+        },
+        {
+          "category": "egress",
+          "label": "Premium Tier internet egress, 400 TB/month",
+          "monthly": 30119.762387695308,
+          "sourceIds": [
+            "gcpEgress"
+          ]
+        },
+        {
+          "category": "misc",
+          "label": "Load balancers, NAT, monitoring, DNS (same allowance as AWS)",
+          "monthly": 5300,
+          "sourceIds": [
+            "assumption"
+          ]
+        }
+      ]
+    },
+    {
+      "provider": "gcp",
+      "plan": "commit1y",
+      "monthly": 390788.0172010803,
+      "annual": 4689456.206412964,
+      "lines": [
+        {
+          "category": "compute",
+          "label": "2,400 vCPU on Compute Engine n2-standard",
+          "monthly": 53611.2,
+          "sourceIds": [
+            "gcpCompute",
+            "gcpCud"
+          ]
+        },
+        {
+          "category": "blockStorage",
+          "label": "90,000 GB balanced persistent disk",
+          "monthly": 9000,
+          "sourceIds": [
+            "assumption"
+          ]
+        },
+        {
+          "category": "kubernetes",
+          "label": "6 GKE Standard clusters",
+          "monthly": 438.00000000000006,
+          "sourceIds": [
+            "assumption"
+          ]
+        },
+        {
+          "category": "database",
+          "label": "Cloud SQL MySQL: 10 HA primaries + 20 read replicas (16 vCPU / 128 GiB), storage on every copy",
+          "monthly": 61293.92,
+          "sourceIds": [
+            "gcpSql"
+          ]
+        },
+        {
+          "category": "cache",
+          "label": "Memorystore for Redis Standard, 660 GiB provisioned (replica included)",
+          "monthly": 11567.58,
+          "sourceIds": [
+            "gcpRedis"
+          ]
+        },
+        {
+          "category": "search",
+          "label": "Self-managed Elasticsearch: 100 x n2-highmem-8 + 80,000 GB SSD PD (no managed OpenSearch on GCP)",
+          "monthly": 37690,
+          "sourceIds": [
+            "gcpHighmem",
+            "assumption"
+          ]
+        },
+        {
+          "category": "objectStorage",
+          "label": "Cloud Storage Standard dual-region, 8 PB billed (all copies)",
+          "monthly": 177600,
+          "sourceIds": [
+            "gcpStorage"
+          ]
+        },
+        {
+          "category": "cdn",
+          "label": "Cloud CDN, 75 TB/month (+10% cache fill)",
+          "monthly": 4167.554813385009,
+          "sourceIds": [
+            "gcpCdn"
+          ]
+        },
+        {
+          "category": "egress",
+          "label": "Premium Tier internet egress, 400 TB/month",
+          "monthly": 30119.762387695308,
+          "sourceIds": [
+            "gcpEgress"
+          ]
+        },
+        {
+          "category": "misc",
+          "label": "Load balancers, NAT, monitoring, DNS (same allowance as AWS)",
+          "monthly": 5300,
+          "sourceIds": [
+            "assumption"
+          ]
+        }
+      ]
+    },
+    {
+      "provider": "gcp",
+      "plan": "commit3y",
+      "monthly": 353418.9960010803,
+      "annual": 4241027.952012964,
+      "lines": [
+        {
+          "category": "compute",
+          "label": "2,400 vCPU on Compute Engine n2-standard",
+          "monthly": 38281.200000000004,
+          "sourceIds": [
+            "gcpCompute",
+            "gcpCud"
+          ]
+        },
+        {
+          "category": "blockStorage",
+          "label": "90,000 GB balanced persistent disk",
+          "monthly": 9000,
+          "sourceIds": [
+            "assumption"
+          ]
+        },
+        {
+          "category": "kubernetes",
+          "label": "6 GKE Standard clusters",
+          "monthly": 438.00000000000006,
+          "sourceIds": [
+            "assumption"
+          ]
+        },
+        {
+          "category": "database",
+          "label": "Cloud SQL MySQL: 10 HA primaries + 20 read replicas (16 vCPU / 128 GiB), storage on every copy",
+          "monthly": 49020.1088,
+          "sourceIds": [
+            "gcpSql"
+          ]
+        },
+        {
+          "category": "cache",
+          "label": "Memorystore for Redis Standard, 660 GiB provisioned (replica included)",
+          "monthly": 8675.685,
+          "sourceIds": [
+            "gcpRedis"
+          ]
+        },
+        {
+          "category": "search",
+          "label": "Self-managed Elasticsearch: 100 x n2-highmem-8 + 80,000 GB SSD PD (no managed OpenSearch on GCP)",
+          "monthly": 30816.684999999998,
+          "sourceIds": [
+            "gcpHighmem",
+            "assumption"
+          ]
+        },
+        {
+          "category": "objectStorage",
+          "label": "Cloud Storage Standard dual-region, 8 PB billed (all copies)",
+          "monthly": 177600,
+          "sourceIds": [
+            "gcpStorage"
+          ]
+        },
+        {
+          "category": "cdn",
+          "label": "Cloud CDN, 75 TB/month (+10% cache fill)",
+          "monthly": 4167.554813385009,
+          "sourceIds": [
+            "gcpCdn"
+          ]
+        },
+        {
+          "category": "egress",
+          "label": "Premium Tier internet egress, 400 TB/month",
+          "monthly": 30119.762387695308,
+          "sourceIds": [
+            "gcpEgress"
+          ]
+        },
+        {
+          "category": "misc",
+          "label": "Load balancers, NAT, monitoring, DNS (same allowance as AWS)",
+          "monthly": 5300,
+          "sourceIds": [
+            "assumption"
+          ]
+        }
+      ]
+    }
+  ],
+  "e2": [
+    {
+      "scope": "full",
+      "provider": "aws",
+      "plan": "onDemand",
+      "cloud5y": 25797459,
+      "owned5y": 7430000,
+      "savings5y": 18367459,
+      "breakEvenMonth": 7
+    },
+    {
+      "scope": "full",
+      "provider": "aws",
+      "plan": "commit1y",
+      "cloud5y": 21624423.000000004,
+      "owned5y": 7430000,
+      "savings5y": 14194423.000000004,
+      "breakEvenMonth": 9
+    },
+    {
+      "scope": "full",
+      "provider": "aws",
+      "plan": "commit3y",
+      "cloud5y": 19422090,
+      "owned5y": 7430000,
+      "savings5y": 11992090,
+      "breakEvenMonth": 10
+    },
+    {
+      "scope": "full",
+      "provider": "gcp",
+      "plan": "onDemand",
+      "cloud5y": 25559908.332064822,
+      "owned5y": 7430000,
+      "savings5y": 18129908.332064822,
+      "breakEvenMonth": 7
+    },
+    {
+      "scope": "full",
+      "provider": "gcp",
+      "plan": "commit1y",
+      "cloud5y": 23447281.032064818,
+      "owned5y": 7430000,
+      "savings5y": 16017281.032064818,
+      "breakEvenMonth": 8
+    },
+    {
+      "scope": "full",
+      "provider": "gcp",
+      "plan": "commit3y",
+      "cloud5y": 21205139.760064818,
+      "owned5y": 7430000,
+      "savings5y": 13775139.760064818,
+      "breakEvenMonth": 9
+    },
+    {
+      "scope": "computeOnly",
+      "provider": "aws",
+      "plan": "onDemand",
+      "cloud5y": 15588459,
+      "owned5y": 4980000,
+      "savings5y": 10608459,
+      "breakEvenMonth": 4
+    },
+    {
+      "scope": "computeOnly",
+      "provider": "aws",
+      "plan": "commit1y",
+      "cloud5y": 11415423.000000002,
+      "owned5y": 4980000,
+      "savings5y": 6435423.000000002,
+      "breakEvenMonth": 6
+    },
+    {
+      "scope": "computeOnly",
+      "provider": "aws",
+      "plan": "commit3y",
+      "cloud5y": 9213090,
+      "owned5y": 4980000,
+      "savings5y": 4233090,
+      "breakEvenMonth": 9
+    },
+    {
+      "scope": "computeOnly",
+      "provider": "gcp",
+      "plan": "onDemand",
+      "cloud5y": 14903908.332064819,
+      "owned5y": 4980000,
+      "savings5y": 9923908.332064819,
+      "breakEvenMonth": 4
+    },
+    {
+      "scope": "computeOnly",
+      "provider": "gcp",
+      "plan": "commit1y",
+      "cloud5y": 12791281.032064818,
+      "owned5y": 4980000,
+      "savings5y": 7811281.032064818,
+      "breakEvenMonth": 5
+    },
+    {
+      "scope": "computeOnly",
+      "provider": "gcp",
+      "plan": "commit3y",
+      "cloud5y": 10549139.76006482,
+      "owned5y": 4980000,
+      "savings5y": 5569139.76006482,
+      "breakEvenMonth": 7
+    }
+  ],
+  "e3": [
+    {
+      "preset": "37signals, as it happened",
+      "blurb": "AWS on 1-year commitments with their negotiated S3 discount, versus the Dell + Pure Storage hardware they bought, in racks they rent at Deft. No extra staff.",
+      "awsMonthly": 266824.55,
+      "gcpMonthly": 293108.0172010803,
+      "ownedMonthly": 123833.33333333333,
+      "awsSavings5y": 8579473,
+      "gcpSavings5y": 10156481.032064818,
+      "awsBreakEven": 13,
+      "gcpBreakEven": 11
+    },
+    {
+      "preset": "DHH's Feb 2023 math",
+      "blurb": "The compute exit only (S3 stays): $600k of servers over 5 years plus $720k/year of colo, against the non-S3 cloud bill.",
+      "awsMonthly": 190257.05000000002,
+      "gcpMonthly": 213188.0172010803,
+      "ownedMonthly": 70000,
+      "awsSavings5y": 7215423.000000002,
+      "gcpSavings5y": 8591281.032064818,
+      "awsBreakEven": 5,
+      "gcpBreakEven": 4
+    },
+    {
+      "preset": "A company starting from zero",
+      "blurb": "List-price cloud (no private deal), and an owner who must hire two operations engineers and rents colo racks for the first time.",
+      "awsMonthly": 360407.05000000005,
+      "gcpMonthly": 390788.0172010803,
+      "ownedMonthly": 148833.33333333334,
+      "awsSavings5y": 12694423.000000004,
+      "gcpSavings5y": 14517281.032064818,
+      "awsBreakEven": 11,
+      "gcpBreakEven": 9
+    },
+    {
+      "preset": "Cloud at its best",
+      "blurb": "3-year commitments and the full negotiated storage discount, versus owned hardware with 3 extra engineers and a 3-year refresh cycle.",
+      "awsMonthly": 230118.99999999997,
+      "gcpMonthly": 255738.99600108032,
+      "ownedMonthly": 185777.77777777778,
+      "awsSavings5y": 2660473.333333332,
+      "gcpSavings5y": 4197673.093398154,
+      "awsBreakEven": 21,
+      "gcpBreakEven": 17
+    }
+  ],
+  "e4": [
+    {
+      "name": "Cloud purchase plan",
+      "lowLabel": "3-yr commit",
+      "highLabel": "On-demand",
+      "low": 6377139.999999998,
+      "high": 12752508.999999996,
+      "base": 8579473
+    },
+    {
+      "name": "Negotiated storage discount",
+      "lowLabel": "0% (list)",
+      "highLabel": "55% (37signals)",
+      "low": 14194423.000000004,
+      "high": 8579473,
+      "base": 8579473
+    },
+    {
+      "name": "Colocation rent",
+      "lowLabel": "+50%",
+      "highLabel": "Already paid (sunk)",
+      "low": 6779473,
+      "high": 12179473,
+      "base": 8579473
+    },
+    {
+      "name": "Extra ops engineers hired",
+      "lowLabel": "+4 engineers",
+      "highLabel": "None (37signals)",
+      "low": 5579473,
+      "high": 8579473,
+      "base": 8579473
+    },
+    {
+      "name": "Hardware price",
+      "lowLabel": "+50%",
+      "highLabel": "-50%",
+      "low": 7479473,
+      "high": 9679473,
+      "base": 8579473
+    },
+    {
+      "name": "Hardware useful life",
+      "lowLabel": "3 years",
+      "highLabel": "7 years",
+      "low": 7112806.333333334,
+      "high": 9208044.42857143,
+      "base": 8579473
+    },
+    {
+      "name": "Internet egress volume",
+      "lowLabel": "-50%",
+      "highLabel": "+50%",
+      "low": 7979473,
+      "high": 9179473,
+      "base": 8579473
+    }
+  ],
+  "e5": [
+    {
+      "scope": "computeOnly",
+      "peakHourShare": 0.01,
+      "flipAtPeakRatio": 5,
+      "curve": [
+        {
+          "peakToAverage": 1,
+          "cloudHorizon": 11415423.000000002,
+          "onPremHorizon": 4980000,
+          "savings": 6435423.000000002
+        },
+        {
+          "peakToAverage": 1.5,
+          "cloudHorizon": 11440651.8,
+          "onPremHorizon": 5222188.739095955,
+          "savings": 6218463.060904046
+        },
+        {
+          "peakToAverage": 2,
+          "cloudHorizon": 11465880.600000001,
+          "onPremHorizon": 6295146.708961142,
+          "savings": 5170733.891038859
+        },
+        {
+          "peakToAverage": 2.5,
+          "cloudHorizon": 11491109.4,
+          "onPremHorizon": 7368104.678826328,
+          "savings": 4123004.721173672
+        },
+        {
+          "peakToAverage": 3,
+          "cloudHorizon": 11516338.2,
+          "onPremHorizon": 8441062.648691515,
+          "savings": 3075275.5513084847
+        },
+        {
+          "peakToAverage": 4,
+          "cloudHorizon": 11566795.8,
+          "onPremHorizon": 10586978.588421889,
+          "savings": 979817.2115781121
+        },
+        {
+          "peakToAverage": 5,
+          "cloudHorizon": 11617253.4,
+          "onPremHorizon": 12732894.52815226,
+          "savings": -1115641.1281522606
+        },
+        {
+          "peakToAverage": 6,
+          "cloudHorizon": 11667711,
+          "onPremHorizon": 14878810.467882631,
+          "savings": -3211099.4678826313
+        },
+        {
+          "peakToAverage": 7,
+          "cloudHorizon": 11718168.600000001,
+          "onPremHorizon": 17024726.407613,
+          "savings": -5306557.807613
+        },
+        {
+          "peakToAverage": 8,
+          "cloudHorizon": 11768626.200000001,
+          "onPremHorizon": 19170642.347343374,
+          "savings": -7402016.147343373
+        },
+        {
+          "peakToAverage": 9,
+          "cloudHorizon": 11819083.8,
+          "onPremHorizon": 21316558.287073746,
+          "savings": -9497474.487073746
+        },
+        {
+          "peakToAverage": 10,
+          "cloudHorizon": 11869541.4,
+          "onPremHorizon": 23462474.226804122,
+          "savings": -11592932.826804122
+        },
+        {
+          "peakToAverage": 12,
+          "cloudHorizon": 11970456.600000001,
+          "onPremHorizon": 27754306.10626487,
+          "savings": -15783849.50626487
+        },
+        {
+          "peakToAverage": 15,
+          "cloudHorizon": 12121829.4,
+          "onPremHorizon": 34192053.92545599,
+          "savings": -22070224.52545599
+        },
+        {
+          "peakToAverage": 20,
+          "cloudHorizon": 12374117.4,
+          "onPremHorizon": 44921633.62410785,
+          "savings": -32547516.224107854
+        }
+      ]
+    },
+    {
+      "scope": "computeOnly",
+      "peakHourShare": 0.05,
+      "flipAtPeakRatio": 5,
+      "curve": [
+        {
+          "peakToAverage": 1,
+          "cloudHorizon": 11415423.000000002,
+          "onPremHorizon": 4980000,
+          "savings": 6435423.000000002
+        },
+        {
+          "peakToAverage": 1.5,
+          "cloudHorizon": 11541567,
+          "onPremHorizon": 5222188.739095955,
+          "savings": 6319378.260904045
+        },
+        {
+          "peakToAverage": 2,
+          "cloudHorizon": 11667711,
+          "onPremHorizon": 6295146.708961142,
+          "savings": 5372564.291038858
+        },
+        {
+          "peakToAverage": 2.5,
+          "cloudHorizon": 11793855,
+          "onPremHorizon": 7368104.678826328,
+          "savings": 4425750.321173672
+        },
+        {
+          "peakToAverage": 3,
+          "cloudHorizon": 11919999.000000002,
+          "onPremHorizon": 8441062.648691515,
+          "savings": 3478936.3513084874
+        },
+        {
+          "peakToAverage": 4,
+          "cloudHorizon": 12172287,
+          "onPremHorizon": 10586978.588421889,
+          "savings": 1585308.4115781114
+        },
+        {
+          "peakToAverage": 5,
+          "cloudHorizon": 12424575,
+          "onPremHorizon": 12732894.52815226,
+          "savings": -308319.52815226093
+        },
+        {
+          "peakToAverage": 6,
+          "cloudHorizon": 12676863.000000002,
+          "onPremHorizon": 14878810.467882631,
+          "savings": -2201947.4678826295
+        },
+        {
+          "peakToAverage": 7,
+          "cloudHorizon": 12929151.000000002,
+          "onPremHorizon": 17024726.407613,
+          "savings": -4095575.407613
+        },
+        {
+          "peakToAverage": 8,
+          "cloudHorizon": 13181439.000000002,
+          "onPremHorizon": 19170642.347343374,
+          "savings": -5989203.347343372
+        },
+        {
+          "peakToAverage": 9,
+          "cloudHorizon": 13433727,
+          "onPremHorizon": 21316558.287073746,
+          "savings": -7882831.287073746
+        },
+        {
+          "peakToAverage": 10,
+          "cloudHorizon": 13686015.000000002,
+          "onPremHorizon": 23462474.226804122,
+          "savings": -9776459.22680412
+        },
+        {
+          "peakToAverage": 12,
+          "cloudHorizon": 14190591,
+          "onPremHorizon": 27754306.10626487,
+          "savings": -13563715.10626487
+        },
+        {
+          "peakToAverage": 15,
+          "cloudHorizon": 14947455.000000002,
+          "onPremHorizon": 34192053.92545599,
+          "savings": -19244598.925455987
+        },
+        {
+          "peakToAverage": 20,
+          "cloudHorizon": 16208895,
+          "onPremHorizon": 44921633.62410785,
+          "savings": -28712738.624107853
+        }
+      ]
+    },
+    {
+      "scope": "computeOnly",
+      "peakHourShare": 0.1,
+      "flipAtPeakRatio": 6,
+      "curve": [
+        {
+          "peakToAverage": 1,
+          "cloudHorizon": 11415423.000000002,
+          "onPremHorizon": 4980000,
+          "savings": 6435423.000000002
+        },
+        {
+          "peakToAverage": 1.5,
+          "cloudHorizon": 11667711,
+          "onPremHorizon": 5222188.739095955,
+          "savings": 6445522.260904045
+        },
+        {
+          "peakToAverage": 2,
+          "cloudHorizon": 11919999.000000002,
+          "onPremHorizon": 6295146.708961142,
+          "savings": 5624852.29103886
+        },
+        {
+          "peakToAverage": 2.5,
+          "cloudHorizon": 12172287,
+          "onPremHorizon": 7368104.678826328,
+          "savings": 4804182.321173672
+        },
+        {
+          "peakToAverage": 3,
+          "cloudHorizon": 12424575,
+          "onPremHorizon": 8441062.648691515,
+          "savings": 3983512.3513084855
+        },
+        {
+          "peakToAverage": 4,
+          "cloudHorizon": 12929151.000000002,
+          "onPremHorizon": 10586978.588421889,
+          "savings": 2342172.411578113
+        },
+        {
+          "peakToAverage": 5,
+          "cloudHorizon": 13433727,
+          "onPremHorizon": 12732894.52815226,
+          "savings": 700832.4718477391
+        },
+        {
+          "peakToAverage": 6,
+          "cloudHorizon": 13938303.000000002,
+          "onPremHorizon": 14878810.467882631,
+          "savings": -940507.4678826295
+        },
+        {
+          "peakToAverage": 7,
+          "cloudHorizon": 14442879.000000002,
+          "onPremHorizon": 17024726.407613,
+          "savings": -2581847.407613
+        },
+        {
+          "peakToAverage": 8,
+          "cloudHorizon": 14947455.000000002,
+          "onPremHorizon": 19170642.347343374,
+          "savings": -4223187.347343372
+        },
+        {
+          "peakToAverage": 9,
+          "cloudHorizon": 15452031,
+          "onPremHorizon": 21316558.287073746,
+          "savings": -5864527.287073746
+        },
+        {
+          "peakToAverage": 10,
+          "cloudHorizon": 15956607.000000004,
+          "onPremHorizon": 23462474.226804122,
+          "savings": -7505867.226804119
+        },
+        {
+          "peakToAverage": 12,
+          "cloudHorizon": 16965759,
+          "onPremHorizon": 27754306.10626487,
+          "savings": -10788547.10626487
+        },
+        {
+          "peakToAverage": 15,
+          "cloudHorizon": 18479487,
+          "onPremHorizon": 34192053.92545599,
+          "savings": -15712566.925455987
+        },
+        {
+          "peakToAverage": 20,
+          "cloudHorizon": 21002367,
+          "onPremHorizon": 44921633.62410785,
+          "savings": -23919266.624107853
+        }
+      ]
+    },
+    {
+      "scope": "computeOnly",
+      "peakHourShare": 0.2,
+      "flipAtPeakRatio": 8,
+      "curve": [
+        {
+          "peakToAverage": 1,
+          "cloudHorizon": 11415423.000000002,
+          "onPremHorizon": 4980000,
+          "savings": 6435423.000000002
+        },
+        {
+          "peakToAverage": 1.5,
+          "cloudHorizon": 11919999.000000002,
+          "onPremHorizon": 5222188.739095955,
+          "savings": 6697810.260904047
+        },
+        {
+          "peakToAverage": 2,
+          "cloudHorizon": 12424575,
+          "onPremHorizon": 6295146.708961142,
+          "savings": 6129428.291038858
+        },
+        {
+          "peakToAverage": 2.5,
+          "cloudHorizon": 12929151.000000002,
+          "onPremHorizon": 7368104.678826328,
+          "savings": 5561046.3211736735
+        },
+        {
+          "peakToAverage": 3,
+          "cloudHorizon": 13433727,
+          "onPremHorizon": 8441062.648691515,
+          "savings": 4992664.3513084855
+        },
+        {
+          "peakToAverage": 4,
+          "cloudHorizon": 14442879.000000002,
+          "onPremHorizon": 10586978.588421889,
+          "savings": 3855900.411578113
+        },
+        {
+          "peakToAverage": 5,
+          "cloudHorizon": 15452031,
+          "onPremHorizon": 12732894.52815226,
+          "savings": 2719136.471847739
+        },
+        {
+          "peakToAverage": 6,
+          "cloudHorizon": 16461183.000000004,
+          "onPremHorizon": 14878810.467882631,
+          "savings": 1582372.5321173724
+        },
+        {
+          "peakToAverage": 7,
+          "cloudHorizon": 17470335,
+          "onPremHorizon": 17024726.407613,
+          "savings": 445608.59238699824
+        },
+        {
+          "peakToAverage": 8,
+          "cloudHorizon": 18479487,
+          "onPremHorizon": 19170642.347343374,
+          "savings": -691155.347343374
+        },
+        {
+          "peakToAverage": 9,
+          "cloudHorizon": 19488639,
+          "onPremHorizon": 21316558.287073746,
+          "savings": -1827919.2870737463
+        },
+        {
+          "peakToAverage": 10,
+          "cloudHorizon": 20497791.000000004,
+          "onPremHorizon": 23462474.226804122,
+          "savings": -2964683.2268041186
+        },
+        {
+          "peakToAverage": 12,
+          "cloudHorizon": 22516095,
+          "onPremHorizon": 27754306.10626487,
+          "savings": -5238211.106264871
+        },
+        {
+          "peakToAverage": 15,
+          "cloudHorizon": 25543551.000000004,
+          "onPremHorizon": 34192053.92545599,
+          "savings": -8648502.925455984
+        },
+        {
+          "peakToAverage": 20,
+          "cloudHorizon": 30589311,
+          "onPremHorizon": 44921633.62410785,
+          "savings": -14332322.624107853
+        }
+      ]
+    },
+    {
+      "scope": "full",
+      "peakHourShare": 0.01,
+      "flipAtPeakRatio": 9,
+      "curve": [
+        {
+          "peakToAverage": 1,
+          "cloudHorizon": 21624423.000000004,
+          "onPremHorizon": 7430000,
+          "savings": 14194423.000000004
+        },
+        {
+          "peakToAverage": 1.5,
+          "cloudHorizon": 21649651.8,
+          "onPremHorizon": 7672188.739095955,
+          "savings": 13977463.060904045
+        },
+        {
+          "peakToAverage": 2,
+          "cloudHorizon": 21674880.6,
+          "onPremHorizon": 8745146.708961144,
+          "savings": 12929733.891038857
+        },
+        {
+          "peakToAverage": 2.5,
+          "cloudHorizon": 21700109.4,
+          "onPremHorizon": 9818104.67882633,
+          "savings": 11882004.721173668
+        },
+        {
+          "peakToAverage": 3,
+          "cloudHorizon": 21725338.2,
+          "onPremHorizon": 10891062.648691516,
+          "savings": 10834275.551308483
+        },
+        {
+          "peakToAverage": 4,
+          "cloudHorizon": 21775795.800000004,
+          "onPremHorizon": 13036978.588421889,
+          "savings": 8738817.211578116
+        },
+        {
+          "peakToAverage": 5,
+          "cloudHorizon": 21826253.400000002,
+          "onPremHorizon": 15182894.528152259,
+          "savings": 6643358.871847743
+        },
+        {
+          "peakToAverage": 6,
+          "cloudHorizon": 21876711,
+          "onPremHorizon": 17328810.46788263,
+          "savings": 4547900.5321173705
+        },
+        {
+          "peakToAverage": 7,
+          "cloudHorizon": 21927168.6,
+          "onPremHorizon": 19474726.407613005,
+          "savings": 2452442.192386996
+        },
+        {
+          "peakToAverage": 8,
+          "cloudHorizon": 21977626.200000003,
+          "onPremHorizon": 21620642.347343374,
+          "savings": 356983.85265662894
+        },
+        {
+          "peakToAverage": 9,
+          "cloudHorizon": 22028083.799999997,
+          "onPremHorizon": 23766558.287073746,
+          "savings": -1738474.4870737493
+        },
+        {
+          "peakToAverage": 10,
+          "cloudHorizon": 22078541.4,
+          "onPremHorizon": 25912474.226804126,
+          "savings": -3833932.8268041275
+        },
+        {
+          "peakToAverage": 12,
+          "cloudHorizon": 22179456.599999998,
+          "onPremHorizon": 30204306.10626487,
+          "savings": -8024849.506264873
+        },
+        {
+          "peakToAverage": 15,
+          "cloudHorizon": 22330829.4,
+          "onPremHorizon": 36642053.925455995,
+          "savings": -14311224.525455996
+        },
+        {
+          "peakToAverage": 20,
+          "cloudHorizon": 22583117.400000002,
+          "onPremHorizon": 47371633.62410785,
+          "savings": -24788516.22410785
+        }
+      ]
+    },
+    {
+      "scope": "full",
+      "peakHourShare": 0.05,
+      "flipAtPeakRatio": 9,
+      "curve": [
+        {
+          "peakToAverage": 1,
+          "cloudHorizon": 21624423.000000004,
+          "onPremHorizon": 7430000,
+          "savings": 14194423.000000004
+        },
+        {
+          "peakToAverage": 1.5,
+          "cloudHorizon": 21750567,
+          "onPremHorizon": 7672188.739095955,
+          "savings": 14078378.260904044
+        },
+        {
+          "peakToAverage": 2,
+          "cloudHorizon": 21876711,
+          "onPremHorizon": 8745146.708961144,
+          "savings": 13131564.291038856
+        },
+        {
+          "peakToAverage": 2.5,
+          "cloudHorizon": 22002855,
+          "onPremHorizon": 9818104.67882633,
+          "savings": 12184750.32117367
+        },
+        {
+          "peakToAverage": 3,
+          "cloudHorizon": 22128999,
+          "onPremHorizon": 10891062.648691516,
+          "savings": 11237936.351308484
+        },
+        {
+          "peakToAverage": 4,
+          "cloudHorizon": 22381287,
+          "onPremHorizon": 13036978.588421889,
+          "savings": 9344308.411578111
+        },
+        {
+          "peakToAverage": 5,
+          "cloudHorizon": 22633575,
+          "onPremHorizon": 15182894.528152259,
+          "savings": 7450680.471847741
+        },
+        {
+          "peakToAverage": 6,
+          "cloudHorizon": 22885863.000000004,
+          "onPremHorizon": 17328810.46788263,
+          "savings": 5557052.532117374
+        },
+        {
+          "peakToAverage": 7,
+          "cloudHorizon": 23138151.000000004,
+          "onPremHorizon": 19474726.407613005,
+          "savings": 3663424.5923869982
+        },
+        {
+          "peakToAverage": 8,
+          "cloudHorizon": 23390439,
+          "onPremHorizon": 21620642.347343374,
+          "savings": 1769796.652656626
+        },
+        {
+          "peakToAverage": 9,
+          "cloudHorizon": 23642727,
+          "onPremHorizon": 23766558.287073746,
+          "savings": -123831.28707374632
+        },
+        {
+          "peakToAverage": 10,
+          "cloudHorizon": 23895015,
+          "onPremHorizon": 25912474.226804126,
+          "savings": -2017459.226804126
+        },
+        {
+          "peakToAverage": 12,
+          "cloudHorizon": 24399591,
+          "onPremHorizon": 30204306.10626487,
+          "savings": -5804715.106264871
+        },
+        {
+          "peakToAverage": 15,
+          "cloudHorizon": 25156455,
+          "onPremHorizon": 36642053.925455995,
+          "savings": -11485598.925455995
+        },
+        {
+          "peakToAverage": 20,
+          "cloudHorizon": 26417895,
+          "onPremHorizon": 47371633.62410785,
+          "savings": -20953738.624107853
+        }
+      ]
+    },
+    {
+      "scope": "full",
+      "peakHourShare": 0.1,
+      "flipAtPeakRatio": 12,
+      "curve": [
+        {
+          "peakToAverage": 1,
+          "cloudHorizon": 21624423.000000004,
+          "onPremHorizon": 7430000,
+          "savings": 14194423.000000004
+        },
+        {
+          "peakToAverage": 1.5,
+          "cloudHorizon": 21876711,
+          "onPremHorizon": 7672188.739095955,
+          "savings": 14204522.260904044
+        },
+        {
+          "peakToAverage": 2,
+          "cloudHorizon": 22128999,
+          "onPremHorizon": 8745146.708961144,
+          "savings": 13383852.291038856
+        },
+        {
+          "peakToAverage": 2.5,
+          "cloudHorizon": 22381287,
+          "onPremHorizon": 9818104.67882633,
+          "savings": 12563182.32117367
+        },
+        {
+          "peakToAverage": 3,
+          "cloudHorizon": 22633575,
+          "onPremHorizon": 10891062.648691516,
+          "savings": 11742512.351308484
+        },
+        {
+          "peakToAverage": 4,
+          "cloudHorizon": 23138151.000000004,
+          "onPremHorizon": 13036978.588421889,
+          "savings": 10101172.411578115
+        },
+        {
+          "peakToAverage": 5,
+          "cloudHorizon": 23642727,
+          "onPremHorizon": 15182894.528152259,
+          "savings": 8459832.471847741
+        },
+        {
+          "peakToAverage": 6,
+          "cloudHorizon": 24147303.000000004,
+          "onPremHorizon": 17328810.46788263,
+          "savings": 6818492.532117374
+        },
+        {
+          "peakToAverage": 7,
+          "cloudHorizon": 24651879,
+          "onPremHorizon": 19474726.407613005,
+          "savings": 5177152.5923869945
+        },
+        {
+          "peakToAverage": 8,
+          "cloudHorizon": 25156455,
+          "onPremHorizon": 21620642.347343374,
+          "savings": 3535812.652656626
+        },
+        {
+          "peakToAverage": 9,
+          "cloudHorizon": 25661031,
+          "onPremHorizon": 23766558.287073746,
+          "savings": 1894472.7129262537
+        },
+        {
+          "peakToAverage": 10,
+          "cloudHorizon": 26165607.000000004,
+          "onPremHorizon": 25912474.226804126,
+          "savings": 253132.77319587767
+        },
+        {
+          "peakToAverage": 12,
+          "cloudHorizon": 27174759,
+          "onPremHorizon": 30204306.10626487,
+          "savings": -3029547.1062648706
+        },
+        {
+          "peakToAverage": 15,
+          "cloudHorizon": 28688487,
+          "onPremHorizon": 36642053.925455995,
+          "savings": -7953566.925455995
+        },
+        {
+          "peakToAverage": 20,
+          "cloudHorizon": 31211367,
+          "onPremHorizon": 47371633.62410785,
+          "savings": -16160266.624107853
+        }
+      ]
+    },
+    {
+      "scope": "full",
+      "peakHourShare": 0.2,
+      "flipAtPeakRatio": 15,
+      "curve": [
+        {
+          "peakToAverage": 1,
+          "cloudHorizon": 21624423.000000004,
+          "onPremHorizon": 7430000,
+          "savings": 14194423.000000004
+        },
+        {
+          "peakToAverage": 1.5,
+          "cloudHorizon": 22128999,
+          "onPremHorizon": 7672188.739095955,
+          "savings": 14456810.260904044
+        },
+        {
+          "peakToAverage": 2,
+          "cloudHorizon": 22633575,
+          "onPremHorizon": 8745146.708961144,
+          "savings": 13888428.291038856
+        },
+        {
+          "peakToAverage": 2.5,
+          "cloudHorizon": 23138151.000000004,
+          "onPremHorizon": 9818104.67882633,
+          "savings": 13320046.321173673
+        },
+        {
+          "peakToAverage": 3,
+          "cloudHorizon": 23642727,
+          "onPremHorizon": 10891062.648691516,
+          "savings": 12751664.351308484
+        },
+        {
+          "peakToAverage": 4,
+          "cloudHorizon": 24651879,
+          "onPremHorizon": 13036978.588421889,
+          "savings": 11614900.411578111
+        },
+        {
+          "peakToAverage": 5,
+          "cloudHorizon": 25661031,
+          "onPremHorizon": 15182894.528152259,
+          "savings": 10478136.471847741
+        },
+        {
+          "peakToAverage": 6,
+          "cloudHorizon": 26670183.000000004,
+          "onPremHorizon": 17328810.46788263,
+          "savings": 9341372.532117374
+        },
+        {
+          "peakToAverage": 7,
+          "cloudHorizon": 27679335,
+          "onPremHorizon": 19474726.407613005,
+          "savings": 8204608.5923869945
+        },
+        {
+          "peakToAverage": 8,
+          "cloudHorizon": 28688487,
+          "onPremHorizon": 21620642.347343374,
+          "savings": 7067844.652656626
+        },
+        {
+          "peakToAverage": 9,
+          "cloudHorizon": 29697639,
+          "onPremHorizon": 23766558.287073746,
+          "savings": 5931080.712926254
+        },
+        {
+          "peakToAverage": 10,
+          "cloudHorizon": 30706791.000000004,
+          "onPremHorizon": 25912474.226804126,
+          "savings": 4794316.773195878
+        },
+        {
+          "peakToAverage": 12,
+          "cloudHorizon": 32725095,
+          "onPremHorizon": 30204306.10626487,
+          "savings": 2520788.8937351294
+        },
+        {
+          "peakToAverage": 15,
+          "cloudHorizon": 35752551.00000001,
+          "onPremHorizon": 36642053.925455995,
+          "savings": -889502.9254559875
+        },
+        {
+          "peakToAverage": 20,
+          "cloudHorizon": 40798311,
+          "onPremHorizon": 47371633.62410785,
+          "savings": -6573322.624107853
+        }
+      ]
+    }
+  ],
+  "e6": [
+    {
+      "claim": "2022 AWS bill, total",
+      "published": 3201564,
+      "model": 3201894.5999999996,
+      "errorPct": 0.010326203068238757,
+      "sourceId": "spend2022",
+      "note": "Calibrated workload at 1-yr commit rates + 55% S3 discount",
+      "mode": "approx",
+      "pass": true
+    },
+    {
+      "claim": "EC2 / EKS (compute)",
+      "published": 759983,
+      "model": 759168,
+      "errorPct": -0.10723924087775646,
+      "sourceId": "spend2022",
+      "note": "Compute + EBS + EKS",
+      "mode": "approx",
+      "pass": true
+    },
+    {
+      "claim": "RDS (Aurora MySQL)",
+      "published": 473196,
+      "model": 470160,
+      "errorPct": -0.6415946035046788,
+      "sourceId": "spend2022",
+      "note": "",
+      "mode": "approx",
+      "pass": true
+    },
+    {
+      "claim": "OpenSearch",
+      "published": 519959,
+      "model": 516225.6000000001,
+      "errorPct": -0.7180181514311527,
+      "sourceId": "spend2022",
+      "note": "",
+      "mode": "approx",
+      "pass": true
+    },
+    {
+      "claim": "ElastiCache (Redis)",
+      "published": 123852,
+      "model": 122859.00000000003,
+      "errorPct": -0.8017633950198388,
+      "sourceId": "spend2022",
+      "note": "",
+      "mode": "approx",
+      "pass": true
+    },
+    {
+      "claim": "S3",
+      "published": 907838,
+      "model": 918809.9999999998,
+      "errorPct": 1.2085856727741917,
+      "sourceId": "spend2022",
+      "note": "List price minus negotiated 4-year discount",
+      "mode": "approx",
+      "pass": true
+    },
+    {
+      "claim": "CloudFront",
+      "published": 66742,
+      "model": 65580,
+      "errorPct": -1.7410326331245691,
+      "sourceId": "spend2022",
+      "note": "",
+      "mode": "approx",
+      "pass": true
+    },
+    {
+      "claim": "DHH's yearly cost after exit",
+      "published": 840000,
+      "model": 840000,
+      "errorPct": 0,
+      "sourceId": "save7m",
+      "note": "$600k / 5 years + $720k colo",
+      "mode": "approx",
+      "pass": true
+    },
+    {
+      "claim": "DHH's 5-year compute-exit savings",
+      "published": 7000000,
+      "model": 6800000,
+      "errorPct": -2.857142857142857,
+      "sourceId": "save7m",
+      "note": "($2.3M - $840k) x 5 - $500k reserve",
+      "mode": "approx",
+      "pass": true
+    },
+    {
+      "claim": "5-year S3-exit savings",
+      "published": 4000000,
+      "model": 4050000,
+      "errorPct": 1.25,
+      "sourceId": "tenMillion",
+      "note": "$1.3M x 5 - $1.5M hardware - ~$0.95M support",
+      "mode": "approx",
+      "pass": true
+    },
+    {
+      "claim": "Combined 5-year savings (\"well over $10M\")",
+      "published": 10000000,
+      "model": 12179473,
+      "errorPct": 21.79473,
+      "sourceId": "tenMillion",
+      "note": "Full scope, racks treated as already paid",
+      "mode": "atLeast",
+      "pass": true
+    },
+    {
+      "claim": "Dell hardware payback (months)",
+      "published": 12,
+      "model": 4.2,
+      "errorPct": -65,
+      "sourceId": "tenMillion",
+      "note": "\"entirely recouped during 2023\" = within 12 months",
+      "mode": "atMost",
+      "pass": true
+    }
+  ]
+}
