@@ -1,0 +1,68 @@
+{
+  "note": "Both stores are local, so this run validates the procedure, not cloud-vs-owned latency.",
+  "seeded": {
+    "objects": 300,
+    "bytes": 104448000
+  },
+  "migration": {
+    "objects": 500,
+    "bytes": 117555200,
+    "copySeconds": 2.56,
+    "verifySeconds": 1.38,
+    "throughputMBps": 45.9,
+    "mismatches": 0,
+    "safeToDeleteSource": true,
+    "egressFeeIfNotWaived": 0.0106
+  },
+  "migratedFileServedAfterSwitch": true,
+  "benchBeforeOnCloud": {
+    "target": "http://127.0.0.1:3001",
+    "sizeKB": 64,
+    "concurrency": 8,
+    "results": [
+      {
+        "kind": "PUT",
+        "requests": 200,
+        "errors": 0,
+        "p50ms": 21.05,
+        "p95ms": 55.29,
+        "p99ms": 75.03,
+        "reqPerSec": 331.4
+      },
+      {
+        "kind": "GET",
+        "requests": 200,
+        "errors": 0,
+        "p50ms": 14.9,
+        "p95ms": 23.74,
+        "p99ms": 29.98,
+        "reqPerSec": 526.1
+      }
+    ]
+  },
+  "benchAfterOnOwned": {
+    "target": "http://127.0.0.1:3002",
+    "sizeKB": 64,
+    "concurrency": 8,
+    "results": [
+      {
+        "kind": "PUT",
+        "requests": 200,
+        "errors": 0,
+        "p50ms": 18.02,
+        "p95ms": 40.45,
+        "p99ms": 52.31,
+        "reqPerSec": 387.9
+      },
+      {
+        "kind": "GET",
+        "requests": 200,
+        "errors": 0,
+        "p50ms": 17.94,
+        "p95ms": 36.19,
+        "p99ms": 37.23,
+        "reqPerSec": 410.5
+      }
+    ]
+  }
+}

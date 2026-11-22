@@ -1,0 +1,32 @@
+# "Our own data center" on one machine: an S3-compatible store (MinIO, standing in for
+# 37signals' Pure Storage arrays) and the attachments service in front of it.
+#   docker compose up -d   ->  app on http://localhost:3000, MinIO console on http://localhost:9001
+services:
+  storage:
+    image: minio/minio:latest
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    ports: ["9000:9000", "9001:9001"]
+    volumes: [storage-data:/data]
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 5s
+  create-bucket:
+    image: minio/mc:latest
+    depends_on: { storage: { condition: service_healthy } }
+    entrypoint: >
+      sh -c "mc alias set local http://storage:9000 minioadmin minioadmin &&
+             mc mb --ignore-existing local/attachments"
+  app:
+    build: .
+    depends_on: [create-bucket]
+    environment:
+      S3_ENDPOINT: http://storage:9000
+      S3_BUCKET: attachments
+      S3_ACCESS_KEY_ID: minioadmin
+      S3_SECRET_ACCESS_KEY: minioadmin
+    ports: ["3000:80"]
+volumes:
+  storage-data:

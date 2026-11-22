@@ -1,0 +1,46 @@
+# Kamal 2 configuration — the tool 37signals built to replace Kubernetes for its cloud exit.
+# Deploys the attachments service and a MinIO "accessory" to a plain Linux VM over SSH.
+#   gem install kamal   (or: docker run ghcr.io/basecamp/kamal)
+#   kamal setup         first deploy: installs Docker on the VM, starts kamal-proxy, MinIO and the app
+#   kamal deploy        later deploys: zero-downtime swap, health-checked on /up
+service: attachments
+image: YOUR_DOCKERHUB_USER/attachments
+
+servers:
+  web:
+    - YOUR_VM_IP            # e.g. an Oracle Cloud Always Free VM or any VPS
+
+proxy:
+  ssl: false                # set true and add `host:` once you point a domain at the VM
+  app_port: 80
+  healthcheck:
+    path: /up
+
+registry:
+  username: YOUR_DOCKERHUB_USER
+  password:
+    - KAMAL_REGISTRY_PASSWORD   # read from .kamal/secrets
+
+env:
+  clear:
+    S3_ENDPOINT: http://attachments-storage:9000
+    S3_BUCKET: attachments
+  secret:
+    - S3_ACCESS_KEY_ID
+    - S3_SECRET_ACCESS_KEY
+
+builder:
+  arch: amd64               # use arm64 for Oracle Ampere VMs
+
+accessories:
+  storage:
+    image: minio/minio:latest
+    host: YOUR_VM_IP
+    port: "127.0.0.1:9000:9000"
+    cmd: server /data
+    env:
+      secret:
+        - MINIO_ROOT_USER
+        - MINIO_ROOT_PASSWORD
+    directories:
+      - data:/data
