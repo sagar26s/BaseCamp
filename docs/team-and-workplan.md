@@ -4,10 +4,9 @@ Fill in names and GitHub usernames. Every member should push their own commits f
 
 | Member | GitHub | Owns | Commits expected in |
 |---|---|---|---|
-| Sagar Surati | | Cost model and calculator (`app/src/model`, UI), deployment | `app/`, `.github/` |
-| Member 2 | | Case research, source dossier, report sections 1–4 | `docs/`, report |
-| Member 3 | | Pricing-calculator estimates (AWS + GCP), evidence table, exports | `docs/calculator-entry-sheets.md`, `docs/calculator-exports/` |
-| Member 4 | | Mini-repatriation lab on a real VM, measurements, report section on results | `lab/`, `results/` |
+| Sagar Surati | | Cost model and calculator (`app/`), CI/CD and deployment | `app/`, `.github/` |
+| Kanishk | | Official AWS and GCP pricing-calculator estimates, evidence table, review of the case-research sections | `docs/calculator-entry-sheets.md`, `docs/calculator-exports/` |
+| Dharm | | Mini-repatriation lab on a real S3 bucket and VM; latency, scaling and cost measurements | `lab/`, `results/` |
 
 ## Mapping to the course plan
 
