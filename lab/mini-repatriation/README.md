@@ -29,25 +29,27 @@ curl -X PUT --data-binary @README.md http://localhost:3000/files/readme.md
 curl http://localhost:3000/files/readme.md
 ```
 
-## 3. The real experiment: AWS S3 to a VM you control
+## 3. The real experiment: AWS S3 to storage you control
 
-You need an AWS free-tier account (S3) and one Linux VM, for example an Oracle Cloud Always Free instance. Only you can create these accounts.
+**Step-by-step guide (AWS account, least-privilege IAM policy, `.env`, running, cleanup, troubleshooting): [DHARM-GUIDE.md](DHARM-GUIDE.md).**
 
-1. **Cloud phase.** Create an S3 bucket and run the service against it on your laptop:
-   ```bash
-   S3_BUCKET=<your-bucket> S3_REGION=ap-south-1 S3_ACCESS_KEY_ID=... S3_SECRET_ACCESS_KEY=... npm start
-   TARGET=http://localhost:3000 N=200 SIZE_KB=64 npm run bench     # record p50/p95
-   ```
-2. **Stand up owned storage on the VM** with Kamal: fill in `config/deploy.yml` and `.kamal/secrets`, then `kamal setup`.
-3. **Migrate:**
-   ```bash
-   SRC_BUCKET=<your-bucket> SRC_REGION=ap-south-1 SRC_ACCESS_KEY_ID=... SRC_SECRET_ACCESS_KEY=... \
-   DST_ENDPOINT=http://<vm-ip>:9000 DST_BUCKET=attachments DST_ACCESS_KEY_ID=... DST_SECRET_ACCESS_KEY=... \
-   REPORT=../../results/lab-aws.json npm run migrate
-   ```
-   The report shows objects, bytes, throughput, mismatches, and what the egress would have cost at $0.09/GB.
-4. **Owned phase.** Benchmark the deployed service: `TARGET=http://<vm-ip> npm run bench`.
-5. **Cost.** Put the S3 bill (storage, requests, egress) and the VM's monthly cost side by side in the report. Do the same for a "what if we had 10 TB" projection using the calculator's price book.
+One command runs the whole sequence: preflight, seed S3, benchmark on S3, migrate and verify, switch, benchmark on owned storage, and cost comparison. It writes `results/lab-aws.json` (the same fields as `lab-local.json`, plus a `cost` block):
+
+```bash
+./lab.sh --dry-run          # same sequence against a fake local S3: no AWS account, no .env
+./lab.sh preflight          # check the keys, region, bucket and permissions in .env
+./lab.sh --cleanup          # real run, then delete the S3 test files (add --minio for MinIO in Docker)
+./lab.sh cleanup --delete-bucket
+```
+
+On Windows, use `lab-WINDOWS.bat` with the same arguments. Settings are in `.env`; see `.env.example`. The runner drives `server.js`, `scripts/bench.mjs` and `scripts/migrate.mjs` (all configured by environment variables, see `s3.js`), so the manual steps below still work.
+
+Manual version, with owned storage deployed to a VM with Kamal:
+
+1. **Cloud phase.** Run the service against your bucket: `S3_BUCKET=<bucket> S3_REGION=us-east-1 S3_ACCESS_KEY_ID=... S3_SECRET_ACCESS_KEY=... npm start`, then `TARGET=http://localhost:3000 N=200 SIZE_KB=64 npm run bench`.
+2. **Owned storage on the VM** with Kamal: fill in `config/deploy.yml` and `.kamal/secrets`, then run `kamal setup`.
+3. **Migrate:** `SRC_BUCKET=... SRC_REGION=... SRC_ACCESS_KEY_ID=... SRC_SECRET_ACCESS_KEY=... DST_ENDPOINT=http://<vm>:9000 DST_BUCKET=attachments DST_ACCESS_KEY_ID=... DST_SECRET_ACCESS_KEY=... npm run migrate`
+4. **Owned phase:** `TARGET=http://<vm-ip> npm run bench`.
 
 ## What to record for the report
 
@@ -57,4 +59,4 @@ You need an AWS free-tier account (S3) and one Linux VM, for example an Oracle C
 | Mismatches (must be 0 before deleting the source) | `migrate.mjs` report |
 | Egress fee avoided or paid | `migrate.mjs` report (`egressFeeIfNotWaived`) |
 | PUT/GET latency p50/p95/p99, requests per second, before and after | `bench.mjs` |
-| Monthly cost, cloud vs VM | AWS bill / calculator vs VM price |
+| Monthly cost, cloud vs owned; this run's S3 cost; 10 TB projection | `cost` block in `lab-aws.json` (us-east-1 list prices, `OWNED_MONTHLY_USD`) |

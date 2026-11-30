@@ -14,6 +14,7 @@ export function s3FromEnv(prefix = 'S3') {
       credentials: {
         accessKeyId: env('ACCESS_KEY_ID', 'minioadmin'),
         secretAccessKey: env('SECRET_ACCESS_KEY', 'minioadmin'),
+        sessionToken: env('SESSION_TOKEN'), // only for temporary credentials (keys starting with ASIA)
       },
     }),
   };

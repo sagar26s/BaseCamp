@@ -1,0 +1,18 @@
+{
+  "source": "Google Cloud Pricing Calculator (cloud.google.com/products/calculator), entered 2026-12-01, us-central1 (storage dual-region nam4), 1-yr resource-based CUDs, list storage",
+  "shareLink": "https://cloud.google.com/products/calculator/estimate-preview/CiQyZjMzZjY1Yy1hZTMyLTQyODMtYWQxYy0yYzgwZjc5NmNkZmQQAQ%3D%3D",
+  "lines": {
+    "compute": 62595.43,
+    "kubernetes": 445.11,
+    "database": 57614.72,
+    "cache": 11563.2,
+    "search": 37699.93,
+    "objectStorage": 177600.0,
+    "cdn": 4556.8,
+    "egress": 30119.82,
+    "misc": 5300.0
+  },
+  "calculatorTotalMonthly": 382195.01,
+  "totalMonthly": 387495.01,
+  "note": "totalMonthly = calculatorTotalMonthly + misc (5300), which is added from the model"
+}

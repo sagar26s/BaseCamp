@@ -42,6 +42,7 @@ lab/mini-repatriation/   hands-on lab: S3 -> self-hosted S3-compatible storage, 
 docs/
   calculator-entry-sheets.md  exact entries for the AWS and GCP pricing calculators
   aws-calculator-results.md   official AWS calculator figures vs the model (model 4.0% lower)
+  gcp-calculator-results.md   official GCP calculator figures vs the model (model 0.8% higher)
   architecture.md             before/after architecture diagrams (Mermaid)
   team-and-workplan.md        roles and contribution plan
 results/                 generated experiment output (RESULTS.md, results.json, lab-local.json)
@@ -61,6 +62,8 @@ cd ../lab/mini-repatriation
 npm install
 npm run demo         # end-to-end migration demo, no accounts needed
 ```
+
+Real AWS run of the lab (S3 -> owned storage, writes `results/lab-aws.json`): see [lab/mini-repatriation/DHARM-GUIDE.md](lab/mini-repatriation/DHARM-GUIDE.md).
 
 ## Deploying
 

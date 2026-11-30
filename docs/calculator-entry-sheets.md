@@ -73,6 +73,6 @@ Repeat with on-demand (no commitment; GCP applies sustained-use discounts to N2 
 | AWS, 1-yr commit, list S3 | **$375,354** (entered 1 Dec 2026, see `aws-calculator-results.md`) | $360,407 | model 4.0% lower | [calculator.aws estimate](https://calculator.aws/#/estimate?id=b9437d58924a2759f4c60c11a77d6400b26a37d4) ($370,053 in the calculator + $5,300 misc) | pending |
 | AWS, on-demand | | $429,958 | | | |
 | AWS, 3-yr commit | | $323,702 | | | |
-| GCP, 1-yr CUD | | $390,788 | | | |
+| GCP, 1-yr CUD, list storage | **$387,495** (entered 1 Dec 2026, see `gcp-calculator-results.md`) | $390,788 | model 0.8% higher | [GCP estimate](https://cloud.google.com/products/calculator/estimate-preview/CiQyZjMzZjY1Yy1hZTMyLTQyODMtYWQxYy0yYzgwZjc5NmNkZmQQAQ%3D%3D) ($382,195 in the calculator + $5,300 misc) | pending |
 | GCP, on-demand | | $425,998 | | | |
 | GCP, 3-yr CUD | | $353,419 | | | |

@@ -3,6 +3,7 @@
 //   SRC_ENDPOINT=... SRC_BUCKET=... DST_ENDPOINT=... DST_BUCKET=... node scripts/migrate.mjs
 import { createHash } from 'node:crypto';
 import { writeFileSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
 import {
   CreateBucketCommand,
   GetObjectCommand,
@@ -15,12 +16,13 @@ import { s3FromEnv } from '../s3.js';
 const src = s3FromEnv('SRC');
 const dst = s3FromEnv('DST');
 const concurrency = Number(process.env.CONCURRENCY ?? 16);
+const srcPrefix = process.env.SRC_PREFIX || undefined; // optional: only move keys under this prefix
 const egressPerGB = Number(process.env.EGRESS_PER_GB ?? 0.09); // what the source cloud would charge to read the data out
 
 async function* listAll({ client, bucket }) {
   let token;
   do {
-    const page = await client.send(new ListObjectsV2Command({ Bucket: bucket, ContinuationToken: token }));
+    const page = await client.send(new ListObjectsV2Command({ Bucket: bucket, Prefix: srcPrefix, ContinuationToken: token }));
     for (const o of page.Contents ?? []) yield o;
     token = page.IsTruncated ? page.NextContinuationToken : undefined;
   } while (token);
@@ -87,7 +89,7 @@ export async function migrate() {
   return report;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const r = await migrate();
   console.log(JSON.stringify(r, null, 2));
   if (process.env.REPORT) writeFileSync(process.env.REPORT, JSON.stringify(r, null, 2));

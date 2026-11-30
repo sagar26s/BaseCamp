@@ -1,6 +1,7 @@
 // Latency benchmark for the attachments service: N uploads then N downloads, reports p50/p95/p99.
 //   TARGET=http://localhost:3000 N=200 SIZE_KB=64 node scripts/bench.mjs
 import { randomBytes } from 'node:crypto';
+import { pathToFileURL } from 'node:url';
 
 // Settings are read when bench() runs, so one process can benchmark several targets.
 const cfg = () => ({
@@ -8,6 +9,7 @@ const cfg = () => ({
   n: Number(process.env.N ?? 200),
   sizeKB: Number(process.env.SIZE_KB ?? 64),
   concurrency: Number(process.env.CONCURRENCY ?? 8),
+  prefix: process.env.BENCH_PREFIX ?? '', // optional key prefix, so benchmark objects stay inside the lab's folder
 });
 
 const pct = (arr, p) => {
@@ -42,14 +44,14 @@ async function run(kind, fn, { n, concurrency }) {
 
 export async function bench() {
   const c = cfg();
-  const { target, sizeKB, concurrency } = c;
+  const { target, sizeKB, concurrency, prefix } = c;
   const body = randomBytes(sizeKB * 1024);
-  const tag = Date.now().toString(36);
-  const put = await run('PUT', (k) => fetch(`${target}/files/bench-${tag}-${k}`, { method: 'PUT', body }), c);
-  const get = await run('GET', (k) => fetch(`${target}/files/bench-${tag}-${k}`), c);
+  const tag = `${prefix}bench-${Date.now().toString(36)}`;
+  const put = await run('PUT', (k) => fetch(`${target}/files/${tag}-${k}`, { method: 'PUT', body }), c);
+  const get = await run('GET', (k) => fetch(`${target}/files/${tag}-${k}`), c);
   return { target, sizeKB, concurrency, results: [put, get] };
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   console.log(JSON.stringify(await bench(), null, 2));
 }

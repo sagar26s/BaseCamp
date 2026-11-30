@@ -35,9 +35,9 @@ Every line of Sheet A (`calculator-entry-sheets.md`) was entered into the offici
 
 Created 1 Dec 2026. The shared estimate has seven service lines totalling **$370,052.94/month** ($4,440,635.28 over 12 months, no upfront). The $375,354 above is that figure plus the $5,300/month misc line (monitoring, DNS, support and similar), which we add from the model because the calculator has no single service for it.
 
-## Not finished: GCP
+## GCP
 
-- **GCP calculator (Sheet B)**: not yet entered.
+- **GCP calculator (Sheet B)**: entered 1 Dec 2026, see `gcp-calculator-results.md` ($387,495/month incl. misc, model 0.8% higher).
 
 ## How to reproduce (about 15 minutes) and get the share link
 
