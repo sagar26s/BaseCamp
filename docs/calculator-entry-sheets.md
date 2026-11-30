@@ -70,7 +70,7 @@ Repeat with on-demand (no commitment; GCP applies sustained-use discounts to N2 
 
 | Estimate | Calculator total / month | Model total / month | Difference | Share link | Export file |
 |---|---|---|---|---|---|
-| AWS, 1-yr commit, list S3 | **$375,354** (entered 1 Dec 2026, see `aws-calculator-results.md`) | $360,407 | model 4.0% lower | pending: needs a team member to click "Agree and continue" | pending |
+| AWS, 1-yr commit, list S3 | **$375,354** (entered 1 Dec 2026, see `aws-calculator-results.md`) | $360,407 | model 4.0% lower | [calculator.aws estimate](https://calculator.aws/#/estimate?id=b9437d58924a2759f4c60c11a77d6400b26a37d4) ($370,053 in the calculator + $5,300 misc) | pending |
 | AWS, on-demand | | $429,958 | | | |
 | AWS, 3-yr commit | | $323,702 | | | |
 | GCP, 1-yr CUD | | $390,788 | | | |

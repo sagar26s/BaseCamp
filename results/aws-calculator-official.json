@@ -2,15 +2,18 @@
   "source": "AWS Pricing Calculator (calculator.aws), entered 2026-12-01, us-east-1, 1-yr commitments, list S3",
   "lines": {
     "compute": 61784.28,
-    "blockStorage": 7200.00,
-    "kubernetes": 438.00,
+    "blockStorage": 7200.0,
+    "kubernetes": 438.0,
     "database": 44192.81,
     "cache": 10238.25,
-    "search": 43486.00,
-    "objectStorage": 172659.20,
-    "egress": 24371.20,
-    "cdn": 5683.20,
-    "misc": 5300.00
+    "search": 43486.0,
+    "objectStorage": 172659.2,
+    "egress": 24371.2,
+    "cdn": 5683.2,
+    "misc": 5300.0
   },
-  "totalMonthly": 375353.94
+  "totalMonthly": 375353.94,
+  "shareLink": "https://calculator.aws/#/estimate?id=b9437d58924a2759f4c60c11a77d6400b26a37d4",
+  "calculatorTotalMonthly": 370052.94,
+  "note": "totalMonthly = calculatorTotalMonthly + misc (5300), which is added from the model"
 }
