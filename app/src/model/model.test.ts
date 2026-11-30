@@ -92,3 +92,14 @@ describe('spiky load: when the cloud wins', () => {
     for (let i = 2; i < curve.length; i++) expect(curve[i].savings).toBeLessThanOrEqual(curve[i - 1].savings);
   });
 });
+
+// Cross-check against the official AWS Pricing Calculator (docs/aws-calculator-results.md).
+import official from '../../../results/aws-calculator-official.json';
+describe('official AWS calculator cross-check', () => {
+  it('model AWS 1-yr (list S3) total is within 5% of the calculator, and not above it', () => {
+    const r = priceCloud('aws', 'commit1y', WORKLOAD_2022);
+    const gap = (r.monthly - official.totalMonthly) / official.totalMonthly;
+    expect(Math.abs(gap)).toBeLessThan(0.05);
+    expect(r.monthly).toBeLessThanOrEqual(official.totalMonthly);
+  });
+});

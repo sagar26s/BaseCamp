@@ -41,6 +41,7 @@ app/                     React + TypeScript calculator (Vite)
 lab/mini-repatriation/   hands-on lab: S3 -> self-hosted S3-compatible storage, verified; Kamal deploy
 docs/
   calculator-entry-sheets.md  exact entries for the AWS and GCP pricing calculators
+  aws-calculator-results.md   official AWS calculator figures vs the model (model 4.0% lower)
   architecture.md             before/after architecture diagrams (Mermaid)
   team-and-workplan.md        roles and contribution plan
 results/                 generated experiment output (RESULTS.md, results.json, lab-local.json)
