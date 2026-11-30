@@ -1,0 +1,73 @@
+{
+  "entered": "2026-12-01",
+  "note": "monthly figures include the $5,300 misc allowance added from the model; AWS 3-yr Aurora has no No-Upfront option, so Partial Upfront is amortised over 36 months",
+  "aws": {
+    "onDemand": {
+      "calculatorMonthly": 427892.3,
+      "totalMonthly": 433192.3,
+      "model": 429958,
+      "lines": {
+        "eks": 438.0,
+        "elasticache": 14983.25,
+        "opensearch": 58597.0,
+        "aurora": 59864.45,
+        "s3AndEgress": 197030.4,
+        "cloudfront": 5683.2,
+        "ec2AndEbs": 91296.0
+      }
+    },
+    "commit3y": {
+      "calculatorMonthly": 318771.9,
+      "upfront": 303600.0,
+      "effectiveMonthly": 327205.23,
+      "totalMonthly": 332505.23,
+      "model": 323702,
+      "lines": {
+        "eks": 438.0,
+        "elasticache": 7774.5,
+        "opensearch": 35164.0,
+        "aurora": 22833.74,
+        "auroraUpfront": 303600.0,
+        "s3AndEgress": 197030.4,
+        "cloudfront": 5683.2,
+        "ec2AndEbs": 49848.06
+      }
+    }
+  },
+  "gcp": {
+    "onDemand": {
+      "calculatorMonthly": 415910.19,
+      "totalMonthly": 421210.19,
+      "model": 425998,
+      "shareLink": "https://cloud.google.com/products/calculator/estimate-preview/CiQ2MTUyYzcwMS04NzU0LTRjYTctYjYxYi05M2I3OTIwY2EzMzMQAQ%3D%3D",
+      "lines": {
+        "computeWeb": 76864.62,
+        "gke": 445.11,
+        "computeSearch": 44116.88,
+        "cloudSqlPrimaries": 33876.48,
+        "cloudSqlReplicas": 33876.48,
+        "memorystore": 14454.0,
+        "cdn": 4556.8,
+        "egress": 30119.82,
+        "storage": 177600.0
+      }
+    },
+    "commit3y": {
+      "calculatorMonthly": 346162.91,
+      "totalMonthly": 351462.91,
+      "model": 353419,
+      "shareLink": "https://cloud.google.com/products/calculator/estimate-preview/CiRmNjkxMjliMy0zYzAwLTQ3ZTktYTNhZC1jZmIzOWM1NWZhMWEQAQ%3D%3D",
+      "lines": {
+        "computeWeb": 47286.46,
+        "gke": 445.11,
+        "computeSearch": 30816.9,
+        "cloudSqlPrimaries": 23332.71,
+        "cloudSqlReplicas": 23332.71,
+        "memorystore": 8672.4,
+        "cdn": 4556.8,
+        "egress": 30119.82,
+        "storage": 177600.0
+      }
+    }
+  }
+}

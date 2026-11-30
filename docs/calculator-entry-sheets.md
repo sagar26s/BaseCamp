@@ -70,9 +70,9 @@ Repeat with on-demand (no commitment; GCP applies sustained-use discounts to N2 
 
 | Estimate | Calculator total / month | Model total / month | Difference | Share link | Export file |
 |---|---|---|---|---|---|
-| AWS, 1-yr commit, list S3 | **$375,354** (entered 1 Dec 2026, see `aws-calculator-results.md`) | $360,407 | model 4.0% lower | [calculator.aws estimate](https://calculator.aws/#/estimate?id=b9437d58924a2759f4c60c11a77d6400b26a37d4) ($370,053 in the calculator + $5,300 misc) | pending |
-| AWS, on-demand | | $429,958 | | | |
-| AWS, 3-yr commit | | $323,702 | | | |
-| GCP, 1-yr CUD, list storage | **$387,495** (entered 1 Dec 2026, see `gcp-calculator-results.md`) | $390,788 | model 0.8% higher | [GCP estimate](https://cloud.google.com/products/calculator/estimate-preview/CiQyZjMzZjY1Yy1hZTMyLTQyODMtYWQxYy0yYzgwZjc5NmNkZmQQAQ%3D%3D) ($382,195 in the calculator + $5,300 misc) | pending |
-| GCP, on-demand | | $425,998 | | | |
-| GCP, 3-yr CUD | | $353,419 | | | |
+| AWS, 1-yr commit, list S3 | **$375,354** (entered 1 Dec 2026, see `aws-calculator-results.md`) | $360,407 | model 4.0% lower | [calculator.aws estimate](https://calculator.aws/#/estimate?id=b9437d58924a2759f4c60c11a77d6400b26a37d4) ($370,053 in the calculator + $5,300 misc) | `calculator-exports/aws-1yr-commit-list-s3.md`; PDF downloaded 1 Dec |
+| AWS, on-demand | **$433,192** ($427,892 in the calculator + $5,300 misc) | $429,958 | model 0.7% lower | totals only, see `calculator-variants.md` | — |
+| AWS, 3-yr commit | **$332,505** ($318,772/mo + $303,600 Aurora upfront ÷ 36, + $5,300 misc) | $323,702 | model 2.6% lower | totals only, see `calculator-variants.md` | — |
+| GCP, 1-yr CUD, list storage | **$387,495** (entered 1 Dec 2026, see `gcp-calculator-results.md`) | $390,788 | model 0.8% higher | [GCP estimate](https://cloud.google.com/products/calculator/estimate-preview/CiQyZjMzZjY1Yy1hZTMyLTQyODMtYWQxYy0yYzgwZjc5NmNkZmQQAQ%3D%3D) ($382,195 in the calculator + $5,300 misc) | `gcp-calculator-results.md`; CSV downloaded 1 Dec |
+| GCP, on-demand (with sustained-use discounts) | **$421,210** ($415,910 + $5,300 misc) | $425,998 | model 1.1% higher | [GCP estimate](https://cloud.google.com/products/calculator/estimate-preview/CiQ2MTUyYzcwMS04NzU0LTRjYTctYjYxYi05M2I3OTIwY2EzMzMQAQ%3D%3D) | — |
+| GCP, 3-yr CUD | **$351,463** ($346,163 + $5,300 misc) | $353,419 | model 0.6% higher | [GCP estimate](https://cloud.google.com/products/calculator/estimate-preview/CiRmNjkxMjliMy0zYzAwLTQ3ZTktYTNhZC1jZmIzOWM1NWZhMWEQAQ%3D%3D) | — |

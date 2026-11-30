@@ -43,6 +43,7 @@ docs/
   calculator-entry-sheets.md  exact entries for the AWS and GCP pricing calculators
   aws-calculator-results.md   official AWS calculator figures vs the model (model 4.0% lower)
   gcp-calculator-results.md   official GCP calculator figures vs the model (model 0.8% higher)
+  calculator-variants.md      on-demand and 3-yr calculator runs (all six within 4% of the model)
   architecture.md             before/after architecture diagrams (Mermaid)
   team-and-workplan.md        roles and contribution plan
 results/                 generated experiment output (RESULTS.md, results.json, lab-local.json)

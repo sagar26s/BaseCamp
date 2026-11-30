@@ -20,6 +20,6 @@ Fill in names and GitHub usernames. Every member should push their own commits f
 
 ## Remaining hands-on steps (need team accounts)
 
-- [x] Enter Sheets A and B (1-yr) in the AWS and GCP calculators, save share links, fill the evidence table (1 Dec 2026). PDF exports and the on-demand / 3-yr rows still optional.
+- [x] Enter Sheets A and B (1-yr) in the AWS and GCP calculators, save share links, fill the evidence table (1 Dec 2026). All six evidence rows filled (calculator-variants.md).
 - [ ] Run the lab against a real S3 bucket and a VM (`lab/mini-repatriation/README.md`, step 3) and commit `results/lab-aws.json`.
 - [ ] Enable GitHub Pages (Settings → Pages → Source: GitHub Actions) and put the live URL in the README and report.
