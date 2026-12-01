@@ -44,9 +44,10 @@ docs/
   aws-calculator-results.md   official AWS calculator figures vs the model (model 4.0% lower)
   gcp-calculator-results.md   official GCP calculator figures vs the model (model 0.8% higher)
   calculator-variants.md      on-demand and 3-yr calculator runs (all six within 4% of the model)
+  lab-aws-results.md          real-AWS lab run: S3 (Sydney) vs owned storage, 0 mismatches
   architecture.md             before/after architecture diagrams (Mermaid)
   team-and-workplan.md        roles and contribution plan
-results/                 generated experiment output (RESULTS.md, results.json, lab-local.json)
+results/                 generated experiment output (RESULTS.md, results.json, lab-local.json, lab-aws.json)
 .github/workflows/       CI (tests, experiments, lab demo) and GitHub Pages deploy
 ```
 
@@ -64,7 +65,7 @@ npm install
 npm run demo         # end-to-end migration demo, no accounts needed
 ```
 
-Real AWS run of the lab (S3 -> owned storage, writes `results/lab-aws.json`): see [lab/mini-repatriation/DHARM-GUIDE.md](lab/mini-repatriation/DHARM-GUIDE.md).
+Real AWS run of the lab (S3 -> owned storage, writes `results/lab-aws.json`): see [lab/mini-repatriation/DHARM-GUIDE.md](lab/mini-repatriation/DHARM-GUIDE.md). Results of the 1 Dec 2026 run (S3 in Sydney vs owned storage, 0 mismatches, p50 4-6x faster owned): [docs/lab-aws-results.md](docs/lab-aws-results.md).
 
 ## Deploying
 
