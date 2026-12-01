@@ -1,0 +1,105 @@
+{
+  "note": "Real AWS run, 2026-12-01. Cloud phase: the service ran on laptop in Gandhinagar, bucket in AWS Sydney (Free plan allows one region) (win32) against S3 bucket \"it457-repat-lab-sagar-1201\" in ap-southeast-2 (keys under mini-repatriation-lab/). Owned phase: the same service against a built-in local S3-compatible store on the same machine (s3rver). Latency differences therefore include the network path between this machine and S3.",
+  "seeded": {
+    "objects": 300,
+    "bytes": 104448000
+  },
+  "migration": {
+    "objects": 500,
+    "bytes": 117555200,
+    "copySeconds": 29.46,
+    "verifySeconds": 3.47,
+    "throughputMBps": 4,
+    "mismatches": 0,
+    "safeToDeleteSource": true,
+    "egressFeeIfNotWaived": 0.0106
+  },
+  "migratedFileServedAfterSwitch": true,
+  "benchBeforeOnCloud": {
+    "target": "http://127.0.0.1:53074",
+    "sizeKB": 64,
+    "concurrency": 8,
+    "results": [
+      {
+        "kind": "PUT",
+        "requests": 200,
+        "errors": 0,
+        "p50ms": 200.78,
+        "p95ms": 362.88,
+        "p99ms": 1069.26,
+        "reqPerSec": 33
+      },
+      {
+        "kind": "GET",
+        "requests": 200,
+        "errors": 0,
+        "p50ms": 194.75,
+        "p95ms": 362.06,
+        "p99ms": 518.59,
+        "reqPerSec": 35.6
+      }
+    ]
+  },
+  "benchAfterOnOwned": {
+    "target": "http://127.0.0.1:53152",
+    "sizeKB": 64,
+    "concurrency": 8,
+    "results": [
+      {
+        "kind": "PUT",
+        "requests": 200,
+        "errors": 0,
+        "p50ms": 45.52,
+        "p95ms": 66.56,
+        "p99ms": 118.84,
+        "reqPerSec": 162.9
+      },
+      {
+        "kind": "GET",
+        "requests": 200,
+        "errors": 0,
+        "p50ms": 34.92,
+        "p95ms": 44.89,
+        "p99ms": 52.13,
+        "reqPerSec": 222.4
+      }
+    ]
+  },
+  "cost": {
+    "priceBook": {
+      "region": "us-east-1",
+      "s3StandardPerGBMonth": 0.023,
+      "putPer1000": 0.005,
+      "getPer1000": 0.0004,
+      "egressPerGB": 0.09,
+      "egressFreeGBPerMonth": 100,
+      "source": "AWS us-east-1 list prices (S3 Standard storage, PUT/LIST and GET requests, data transfer out), as in app/src/model/prices.ts"
+    },
+    "thisRun": {
+      "putRequests": 504,
+      "getRequests": 701,
+      "requestsUSD": 0.0028,
+      "bytesReadOutOfS3": 130662400,
+      "egressUSDIfFreeAllowanceUsedUp": 0.0118,
+      "egressUSDWithFreeAllowance": 0,
+      "storageUSDPerDayKept": 0.0001,
+      "worstCaseTotalUSD": 0.0146,
+      "note": "Worst case assumes the monthly 100 GB free transfer is already used and the files stay one day before cleanup. Run from an EC2 VM in the bucket's region, the transfer out is free."
+    },
+    "monthlyAtLabScale": {
+      "dataGB": 0.1176,
+      "s3StorageUSD": 0.0027,
+      "ownedUSD": 0,
+      "ownedCostBasis": "own laptop: hardware already paid for, electricity ignored",
+      "note": "At lab scale S3 is almost free and any VM costs more. The lab measures the procedure and latency; the money argument appears at scale (see projection and the main calculator)."
+    },
+    "projection": {
+      "dataTB": 10,
+      "s3StoragePerMonthUSD": 230,
+      "s3StoragePerYearUSD": 2760,
+      "oneTimeExitEgressUSD": 891,
+      "copyHoursAtMeasuredThroughput": 694.44,
+      "note": "Scales this run's measured copy speed (4 MB/s, one machine, one stream pool) to 10 TB. 37signals moved petabytes this way; AWS waived about $250k of exit egress for them (app/src/model/workload.ts)."
+    }
+  }
+}
