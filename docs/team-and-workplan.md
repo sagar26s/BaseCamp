@@ -21,5 +21,5 @@ Fill in names and GitHub usernames. Every member should push their own commits f
 ## Remaining hands-on steps (need team accounts)
 
 - [x] Enter Sheets A and B (1-yr) in the AWS and GCP calculators, save share links, fill the evidence table (1 Dec 2026). All six evidence rows filled (calculator-variants.md).
-- [ ] Run the lab against a real S3 bucket and a VM (`lab/mini-repatriation/README.md`, step 3) and commit `results/lab-aws.json`.
-- [ ] Enable GitHub Pages (Settings → Pages → Source: GitHub Actions) and put the live URL in the README and report.
+- [x] Run the lab against real AWS S3 and commit `results/lab-aws.json` (done 1 Dec 2026, bucket in Sydney because the Free plan allows one region; see `docs/lab-aws-results.md`).
+- [x] Enable GitHub Pages: live at https://sagar26s.github.io/BaseCamp/ (in the README; add it to the report).
