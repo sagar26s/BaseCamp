@@ -2,7 +2,7 @@
 
 **IT457 Cloud Computing group project, DA-IICT.** Case study: Basecamp / 37signals, cloud repatriation for cost savings.
 
-**Live calculator:** `https://<your-github-user>.github.io/<repo-name>/` (deployed by GitHub Actions on every push to `main`)
+**Live calculator:** https://sagar26s.github.io/BaseCamp/ (deployed by GitHub Actions on every push to `main`)
 
 In 2022 37signals, the company behind Basecamp and HEY, spent **$3,201,564** on cloud services. It bought about $700k of Dell servers and $1.5M of Pure Storage arrays, put them in racks it already rented at Deft, and by mid-2025 had closed its AWS account. This repository:
 
